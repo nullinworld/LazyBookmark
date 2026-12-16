@@ -1,5 +1,5 @@
 # LazyBookmark
-按一下書籤就能自動幫你把 myppt.cc 或 lurl.cc 圖床填入今天日期當預設密碼送出
+按一下書籤就能自動幫你把 myppt.cc 或 lurl.cc 圖床填入今天日期當預設密碼並自動送出
 
 https://nullinworld.github.io/LazyBookmark/
 
