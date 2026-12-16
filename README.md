@@ -9,3 +9,6 @@ https://nullinworld.github.io/LazyBookmark/
 4. 回到任意帶密碼的 myppt.cc 或 lurl.cc 圖床網頁，點剛才建立好的書籤即可
 
 注意！若分享者自訂密碼而非使用上傳日期則無效，這個書籤工具僅為懶人用**無法破解別人的密碼**！
+
+## 操作示範
+![操作示範](lazy.gif)
